@@ -1,0 +1,2 @@
+# aiprojects
+trying ai
